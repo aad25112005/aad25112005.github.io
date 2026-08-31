@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAV ═══════════════════ -->
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">alex<span>.</span></a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon theme-toggle__icon--sun">&#9788;</span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon">&#9790;</span>
+        </button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Hello, I'm</p>
+      <h1 class="hero__title">Alex Carter<span class="hero__cursor">|</span></h1>
+      <p class="hero__subtitle">Frontend Developer &amp; UI Designer crafting clean, fast, and meaningful digital experiences.</p>
+      <div class="hero__cta">
+        <a href="#portfolio" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><rect x="1" y="1" width="14" height="22" rx="7" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2" fill="currentColor" class="scroll-dot"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section class="section" id="about">
+    <div class="container about__grid">
+      <div class="about__image-wrap">
+        <div class="about__image-placeholder">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="80" cy="60" r="32" fill="var(--color-accent-muted)"/>
+            <ellipse cx="80" cy="140" rx="56" ry="36" fill="var(--color-accent-muted)"/>
+          </svg>
+        </div>
+        <div class="about__badge">3+ yrs exp.</div>
+      </div>
+      <div class="about__content">
+        <p class="section__label">About Me</p>
+        <h2 class="section__title">Turning ideas into<br/>polished interfaces.</h2>
+        <p class="about__text">I'm a frontend developer with a strong eye for design. I specialise in building responsive, accessible, and performant web applications. I enjoy the space where code meets creativity — and I care deeply about the details that make a product feel great.</p>
+        <p class="about__text">When I'm not pushing pixels, you'll find me hiking, reading design books, or contributing to open-source projects.</p>
+        <a href="#contact" class="btn btn--primary">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SKILLS ═══════════════════ -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <p class="section__label" style="text-align:center">What I Use</p>
+      <h2 class="section__title" style="text-align:center">Skills &amp; Technologies</h2>
+      <div class="skills__grid">
+        <div class="skill-card" data-level="95">
+          <div class="skill-card__icon">⚡</div>
+          <h3>HTML5 &amp; CSS3</h3>
+          <p>Semantic markup, Flexbox, Grid, animations, and custom properties.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-card" data-level="90">
+          <div class="skill-card__icon">🧩</div>
+          <h3>JavaScript</h3>
+          <p>ES2022+, async/await, DOM APIs, and modern browser features.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-card" data-level="85">
+          <div class="skill-card__icon">⚛️</div>
+          <h3>React</h3>
+          <p>Hooks, context, component architecture, and performance optimisation.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-card" data-level="80">
+          <div class="skill-card__icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Figma, design systems, typography, and accessible colour palettes.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-card" data-level="75">
+          <div class="skill-card__icon">🛠️</div>
+          <h3>Tooling &amp; Build</h3>
+          <p>Vite, Webpack, Git, npm, and CI/CD pipelines.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-card" data-level="70">
+          <div class="skill-card__icon">🌐</div>
+          <h3>Node &amp; APIs</h3>
+          <p>Express, REST, GraphQL, and serverless functions.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PORTFOLIO ═══════════════════ -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <p class="section__label" style="text-align:center">Selected Work</p>
+      <h2 class="section__title" style="text-align:center">Projects</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="oss">Open Source</button>
+      </div>
+      <div class="projects__grid" id="projectsGrid">
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__thumb project-card__thumb--1"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web App</span>
+            <h3>Dashboard Analytics</h3>
+            <p>A real-time data dashboard built with React, D3.js, and a WebSocket API for live metric streaming.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">Live Demo →</a>
+              <a href="#" class="link-arrow">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="design">
+          <div class="project-card__thumb project-card__thumb--2"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Design</span>
+            <h3>Arca Design System</h3>
+            <p>A comprehensive component library and design system with full Figma tokens and Storybook integration.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">Case Study →</a>
+              <a href="#" class="link-arrow">Figma →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="oss">
+          <div class="project-card__thumb project-card__thumb--3"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Open Source</span>
+            <h3>useMotion Hook</h3>
+            <p>A lightweight React hook library for declarative scroll-triggered animations with zero dependencies.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">npm →</a>
+              <a href="#" class="link-arrow">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__thumb project-card__thumb--4"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web App</span>
+            <h3>Forge E-Commerce</h3>
+            <p>A headless commerce storefront with Next.js, Sanity CMS, and Stripe Checkout — 98 Lighthouse score.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">Live Demo →</a>
+              <a href="#" class="link-arrow">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="design">
+          <div class="project-card__thumb project-card__thumb--5"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Design</span>
+            <h3>Wandr Travel App</h3>
+            <p>Mobile-first UI/UX design for a travel planning app. Full user research, wireframes, and prototype.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">Case Study →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="oss">
+          <div class="project-card__thumb project-card__thumb--6"></div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Open Source</span>
+            <h3>FlexGrid CLI</h3>
+            <p>A CLI tool that scaffolds responsive CSS Grid layouts interactively from the terminal.</p>
+            <div class="project-card__links">
+              <a href="#" class="link-arrow">npm →</a>
+              <a href="#" class="link-arrow">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="section__label">Get In Touch</p>
+        <h2 class="section__title">Let's build something great together.</h2>
+        <p class="contact__text">Have a project in mind, a question, or just want to say hi? My inbox is always open.</p>
+        <ul class="contact__details">
+          <li><span>📧</span><a href="mailto:alex@example.com">alex@example.com</a></li>
+          <li><span>🔗</span><a href="#">linkedin.com/in/alexcarter</a></li>
+          <li><span>🐙</span><a href="#">github.com/alexcarter</a></li>
+        </ul>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          <span class="btn__text">Send Message</span>
+          <span class="btn__loading" hidden>Sending…</span>
+        </button>
+        <p class="form-success" id="formSuccess" hidden>🎉 Message sent! I'll get back to you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="nav__logo">alex<span>.</span></a>
+      <p class="footer__copy">© <span id="year"></span> Alex Carter. All rights reserved.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="GitHub">GH</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+        <a href="#" aria-label="Twitter/X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
